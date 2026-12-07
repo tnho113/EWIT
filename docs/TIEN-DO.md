@@ -15,7 +15,11 @@
 2. Sửa lỗi phát sinh khi chạy thật (giao phiên phụ Sonnet theo từng project).
 3. B7: thử với lớp **G1-K23** (khai giảng 02/11/2026; K22 đã kết thúc) trong 2–4 tuần.
 
-## Câu hỏi chờ Nery
+## Đề xuất chờ Nery duyệt (05/11/2026)
+- Tích hợp nguồn ngoài cho ⓐ, có thể bật/tắt: tab `cau_hinh` thêm `NGUON_LOP_ID/TAB` (EWIT_LIST ▸ EWT-CLASSES), `NGUON_EF_ID/TAB` (EWIT_LIST ▸ EF_LIST). ID trống = tắt; không mở được / thiếu tab / thiếu cột = bỏ qua, báo lý do. Chỉ đọc nguồn, xem trước rồi mới áp dụng, không tự xóa.
+- Mã lớp chung: `lop.class_id` = `Course_ID` (PME-2A/2B → PME-2.1/2.2). Thêm cột `ma_chuong_trinh`, `gio_mo_zoom` (lop), `ef_list_id` (ef); thêm trạng thái `NOT_STARTED` (để thêm PME-3.2).
+- Code mới `a-danh-muc/NguonNgoai.gs`: nút "Kéo lớp từ EWT-CLASSES", "Cập nhật EF từ EF_LIST". Điền sẵn ef_list_id 19 người chắc; bảng gợi ý 19 người chưa chắc.
+
 - PME-3.2 (NOT START, chưa có ngày) — thêm trạng thái NOT_STARTED? PME-2A/2B có đổi mã thành PME-2.1/2.2 cho khớp EWT-CLASSES không?
 - Màu trạng thái BINH_THUONG, REVISION đang trống (không tô); màu EF mặc định hồng như web cũ — giữ hay điền?
 - Người phụ trách lớp hiện **không** tự có quyền xem web Lịch (cần thêm dòng XEM trong `quyen`) — giữ vậy hay tự cấp?
@@ -28,6 +32,7 @@
 ## Nhật ký phiên (mới nhất ở trên)
 | Ngày | Thiết bị | Nhánh | Tóm tắt |
 |---|---|---|---|
+| 2026-12-07 | Cloud | `claude/sleepy-shannon-xahr78` → `main` | Tóm tắt tiến độ cho Nery; ghi đề xuất tích hợp nguồn ngoài (chờ duyệt) |
 | 2026-11-04 | Cloud | `claude/sleepy-shannon-xahr78` → `main` | WD-22: giờ học chính thức, PP theo năm, EF_LIST ≠ ⓐ.ef; ME02 → SPM-01 (21:15) |
 | 2026-11-04 | Cloud | `claude/sleepy-shannon-xahr78` → `main` | Nery xác nhận TEA=TEACHER, Hoàng Mỹ=PIONEER; cập nhật ⓐ.lop theo EWT-CLASSES: K22/PME-2B/ME02 COMPLETED, thêm KEM-01, KES-02, IME-02, G1-K23; lớp thử chuyển sang G1-K23 |
 | 2026-10-28 | Cloud | `claude/sleepy-shannon-xahr78` → `main` | Đối chiếu EWIT_LIST; tạo sẵn ô chọn + màu cho ⓐ; điền mẫu bước 0 (18 EF, 17 ef_level) |
